@@ -1,6 +1,6 @@
 # Monitor de Recursos do Sistema
 
-Este é o meu primeiro projeto prático como estudante de **Engenharia da Computação**. O script utiliza Python para realizar um diagnóstico rápido da saúde do hardware.
+Este é o meu primeiro projeto prático como estudante de **Engenharia da Computação**. O script utiliza Python para realizar um diagnóstico rápido do hardware.
 
 ## Tecnologias Utilizadas
 * **Python 3.x**: Linguagem principal.
